@@ -15,3 +15,4 @@ This header includes every libft headers
 
 [[libft_string.h]]
 
+[[libft_utils.h]]
