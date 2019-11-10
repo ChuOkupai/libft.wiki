@@ -1,0 +1,17 @@
+### Description
+
+This header includes every libft headers
+
+### Include
+[[libft_ctype.h]]
+
+[[libft_list.h]]
+
+[[libft_macros.h]]
+
+[[libft_memory.h]]
+
+[[libft_stdio.h]]
+
+[[libft_string.h]]
+
