@@ -21,4 +21,4 @@ All headers files are located in [inc](../../tree/master/inc)
 [[libft_utils.h]]
 
 ## License
-License can be found [here](../../tree/master/LICENSE)
+License can be found [here](../../blob/master/LICENSE)
