@@ -2,7 +2,7 @@
 
 ## Headers Description
 
-All headers files are located in [inc](../../tree/master/inc)
+All headers files are located in [inc](../tree/master/inc)
 
 [[libft.h]]
 
