@@ -16,11 +16,6 @@ Not compatible with floating point datatypes.
 Returns the maximum between x and y.
 
 ```c
-#define MAX(x, y) (((x) > (y)) ? (x) : (y))
-```
-Returns the maximum between x and y.
-
-```c
 #define MIN(x, y) (((x) < (y)) ? (x) : (y))
 ```
 Returns the minimum between x and y.
