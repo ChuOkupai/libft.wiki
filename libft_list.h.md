@@ -53,6 +53,13 @@ void ft_list_foreach(t_list *l, void (*f)(void *))
 Apply a function on each content from a list.
 
 ```c
+void ft_list_insert(t_list **l, t_list *elem, int (*cmp)(const void *, const void *))
+```
+Insert an element in a sorted list.
+
+Comparison is done with cmp.
+
+```c
 t_list *ft_list_last(t_list *l);
 ```
 Returns the last element if it exists.
